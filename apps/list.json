@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-01.1",
+  "version": "2026-12-01.2",
   "apps": [
     {
       "id": "bridge-mira",
@@ -69,6 +69,9 @@
     },
     {
       "id": "bridge-cyclefeminin",
+      "origins": [
+        "https://demo-bridge-cycles-files.datasafe.dev"
+      ],
       "statusStreamId": "sync-status-cyclefeminin",
       "name": "cyclefeminin",
       "description": {
@@ -190,6 +193,9 @@
     },
     {
       "id": "bridge-femm",
+      "origins": [
+        "https://demo-bridge-cycles-files.datasafe.dev"
+      ],
       "statusStreamId": "sync-status-femm",
       "name": "FEMM",
       "description": {
@@ -371,6 +377,9 @@
     },
     {
       "id": "bridge-ryb",
+      "origins": [
+        "https://demo-bridge-cycles-files.datasafe.dev"
+      ],
       "statusStreamId": "sync-status-ryb",
       "name": "Read Your Body",
       "description": {
@@ -546,6 +555,9 @@
     },
     {
       "id": "dysnet-registry",
+      "origins": [
+        "https://dev.dysnet.org"
+      ],
       "appCode": "dysnet-registry",
       "grant": "cmc",
       "name": "DysNet",
@@ -575,6 +587,9 @@
     },
     {
       "id": "app-hds-support",
+      "origins": [
+        "https://support-console.datasafe.dev"
+      ],
       "appCode": "app-hds-support",
       "grant": "access",
       "name": "HDS Support Console",
@@ -597,6 +612,9 @@
     },
     {
       "id": "app-dr-hds",
+      "origins": [
+        "https://demo-doctor-dashboard.datasafe.dev"
+      ],
       "appCode": "app-dr-hds",
       "grant": "access",
       "name": "Health Data Safe Doctor Dashboard",
