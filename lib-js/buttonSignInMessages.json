@@ -18,6 +18,14 @@
     "it": "Accedi",
     "pt-BR": "Entrar"
   },
+  "LOGIN_LABEL": {
+    "en": "{LOGIN} with {serviceName}",
+    "fr": "{LOGIN} avec {serviceName}",
+    "de": "{LOGIN} mit {serviceName}",
+    "es": "{LOGIN} con {serviceName}",
+    "it": "{LOGIN} con {serviceName}",
+    "pt-BR": "{LOGIN} com {serviceName}"
+  },
   "LOGOUT_CONFIRM": {
     "en": "Logout ?",
     "fr": "Se Deconnecter ?"
