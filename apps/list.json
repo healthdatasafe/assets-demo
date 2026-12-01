@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-01.2",
+  "version": "2026-12-01.3",
   "apps": [
     {
       "id": "bridge-mira",
@@ -531,9 +531,9 @@
       "provider": "Cycle Intelligence",
       "manifest": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/hds-app-manifest.json",
       "urls": {
-        "web": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/app/",
-        "ios": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/app/",
-        "android": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/app/"
+        "web": "https://cycleintelligence.github.io/app-web-dev/app/",
+        "ios": "https://cycleintelligence.github.io/app-web-dev/app/",
+        "android": "https://cycleintelligence.github.io/app-web-dev/app/"
       }
     },
     {
