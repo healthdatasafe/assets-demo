@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-06.1",
+  "version": "2026-12-01.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -581,6 +581,28 @@
       "description": {
         "en": "For Health Data Safe staff: the team console for support conversations.",
         "fr": "Pour l’équipe Health Data Safe : la console des conversations d’assistance."
+      },
+      "provider": "Health Data Safe"
+    },
+    {
+      "id": "health-data-safe",
+      "appCode": "health-data-safe",
+      "grant": "access",
+      "name": "Health Data Safe",
+      "description": {
+        "en": "The Health Data Safe app: your health data, your documents and the people you share them with.",
+        "fr": "L’app Health Data Safe : vos données de santé, vos documents et les personnes avec qui vous les partagez."
+      },
+      "provider": "Health Data Safe"
+    },
+    {
+      "id": "app-dr-hds",
+      "appCode": "app-dr-hds",
+      "grant": "access",
+      "name": "Health Data Safe Doctor Dashboard",
+      "description": {
+        "en": "For practitioners: the data sets, conversations and documents patients share with them.",
+        "fr": "Pour les praticiens : les jeux de données, conversations et documents que leurs patients partagent avec eux."
       },
       "provider": "Health Data Safe"
     }
