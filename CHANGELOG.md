@@ -4,6 +4,11 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-02.1
+
+- `apps/list.json`: the `bridge-cyclefeminin` entry is named "Cyclefeminin" (was lowercase "cyclefeminin") in its
+  `name`, `description` and `consentMessage`, as the consent and "Welcome back" screens show it. Ids unchanged.
+
 ## 2026-11-27.1
 
 - `legal/manifest.json`: `privacy`, `health-processing` and `research` gain `es`, `it` and `pt-BR` in `title` and
