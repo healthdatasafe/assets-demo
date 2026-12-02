@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-01.3",
+  "version": "2026-12-02.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -73,14 +73,14 @@
         "https://demo-bridge-cycles-files.datasafe.dev"
       ],
       "statusStreamId": "sync-status-cyclefeminin",
-      "name": "cyclefeminin",
+      "name": "Cyclefeminin",
       "description": {
-        "en": "Import your cyclefeminin cycle history into HDS",
-        "fr": "Importez votre historique de cycle cyclefeminin dans HDS"
+        "en": "Import your Cyclefeminin cycle history into HDS",
+        "fr": "Importez votre historique de cycle Cyclefeminin dans HDS"
       },
       "consentMessage": {
-        "en": "The cyclefeminin importer will read your exported cyclefeminin JSON file in your browser and write the cycle, fertility and body-sign events into your HDS account. Nothing is uploaded anywhere else.",
-        "fr": "L'importateur cyclefeminin lit le fichier JSON exporté depuis cyclefeminin dans votre navigateur et écrit les événements de cycle, de fertilité et de signes corporels dans votre compte HDS. Rien n'est envoyé ailleurs."
+        "en": "The Cyclefeminin importer will read your exported Cyclefeminin JSON file in your browser and write the cycle, fertility and body-sign events into your HDS account. Nothing is uploaded anywhere else.",
+        "fr": "L'importateur Cyclefeminin lit le fichier JSON exporté depuis Cyclefeminin dans votre navigateur et écrit les événements de cycle, de fertilité et de signes corporels dans votre compte HDS. Rien n'est envoyé ailleurs."
       },
       "icon": {
         "type": "base64",
