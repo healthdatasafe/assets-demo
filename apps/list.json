@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02.1",
+  "version": "2026-12-07.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -531,10 +531,13 @@
       "provider": "Cycle Intelligence",
       "manifest": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/hds-app-manifest.json",
       "urls": {
-        "web": "https://cycleintelligence.github.io/app-web-dev/app/",
-        "ios": "https://cycleintelligence.github.io/app-web-dev/app/",
-        "android": "https://cycleintelligence.github.io/app-web-dev/app/"
-      }
+        "web": "https://dev.cycleintelligence.com/app/",
+        "ios": "https://dev.cycleintelligence.com/app/",
+        "android": "https://dev.cycleintelligence.com/app/"
+      },
+      "origins": [
+        "https://dev.cycleintelligence.com"
+      ]
     },
     {
       "id": "cycle-intelligence-monitor",
@@ -551,7 +554,10 @@
       },
       "category": "health",
       "provider": "Cycle Intelligence",
-      "manifest": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/hds-app-manifest-monitor.json"
+      "manifest": "https://healthdatasafe.github.io/tbouchard-cycle-intelligence/hds-app-manifest-monitor.json",
+      "origins": [
+        "https://dev.cycleintelligence.com"
+      ]
     },
     {
       "id": "dysnet-registry",
