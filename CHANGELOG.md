@@ -4,6 +4,13 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-07.1
+
+- `apps/list.json`: Cycle Intelligence has its own domain. `cycle-intelligence` opens
+  `https://dev.cycleintelligence.com/app/` (the github.io address redirects there), and both `cycle-intelligence` and
+  `cycle-intelligence-monitor` list `origins: ["https://dev.cycleintelligence.com"]`, so the sign-in page can name
+  them as verified. Manifests unchanged (healthdatasafe.github.io/tbouchard-cycle-intelligence/).
+
 ## 2026-12-02.1
 
 - `apps/list.json`: the `bridge-cyclefeminin` entry is named "Cyclefeminin" (was lowercase "cyclefeminin") in its
