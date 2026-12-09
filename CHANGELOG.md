@@ -4,6 +4,13 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-09.2
+
+- `apps/list.json`: `bridge-ehr-patient-access`'s `lastSync` declares `"countsField": "counts"`, so hds-webapp shows the
+  records imported per family on the connector's card ("128 lab results · 14 vaccinations", and what could not be
+  placed on its own line; plan 133 #10). Needs the hds-webapp release that reads `countsField`; an older webapp ignores
+  the key.
+
 ## 2026-12-09.1
 
 - `apps/list.json`: new connector `bridge-ehr-patient-access` ("Patient portal", plan 133): imports her health records

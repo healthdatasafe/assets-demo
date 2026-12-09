@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-09.1",
+  "version": "2026-12-09.2",
   "apps": [
     {
       "id": "bridge-mira",
@@ -1302,7 +1302,8 @@
         "field": "lastSyncedAt",
         "needsReauthField": "needsReauth",
         "faultyField": "faulty",
-        "connectedField": "connected"
+        "connectedField": "connected",
+        "countsField": "counts"
       }
     }
   ],
