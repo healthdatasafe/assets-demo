@@ -4,6 +4,14 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-09.1
+
+- `apps/list.json`: new connector `bridge-ehr-patient-access` ("Patient portal", plan 133): imports her health records
+  from her patient portal over SMART on FHIR, on `https://demo-bridge-ehr.datasafe.dev` (0.5.2). `statusStreamId`
+  `sync-status-ehr-patient-access` (data-model 4.80.0); 146 permissions at `contribute`, generated from the pack by the
+  bridge (`config/permissions.json`, never hand-listed); hooks `initiate`, `resync`, `disconnect` and the `lastSync`
+  API. The card shows the state only: counts per family need hds-webapp work (plan 133 #10).
+
 ## 2026-12-07.1
 
 - `apps/list.json`: Cycle Intelligence has its own domain. `cycle-intelligence` opens
