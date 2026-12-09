@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-07.1",
+  "version": "2026-12-09.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -510,6 +510,799 @@
           "url": "",
           "embed": false
         }
+      }
+    },
+    {
+      "id": "bridge-ehr-patient-access",
+      "statusStreamId": "sync-status-ehr-patient-access",
+      "name": "Patient portal",
+      "description": {
+        "en": "Import your health records from your patient portal",
+        "fr": "Importez vos dossiers de santé depuis votre portail patient"
+      },
+      "consentMessage": {
+        "en": "Connect your patient portal: the bridge imports your health records (allergies, conditions, medications, vaccinations, lab results, vital signs and clinical documents) into your HDS account, then checks for new ones every day. To avoid duplicates, it can also read what these categories already hold in your account. Before the first import you confirm whose records they are. You can disconnect at any time; records already imported stay in your account.",
+        "fr": "Connectez votre portail patient : la passerelle importe vos dossiers de santé (allergies, problèmes de santé, médicaments, vaccinations, résultats de laboratoire, signes vitaux et documents cliniques) dans votre compte HDS, puis vérifie chaque jour s'il y en a de nouveaux. Pour éviter les doublons, elle peut aussi lire ce que ces catégories contiennent déjà dans votre compte. Avant le premier import, vous confirmez à qui appartiennent ces dossiers. Vous pouvez vous déconnecter à tout moment ; les données déjà importées restent dans votre compte."
+      },
+      "icon": {
+        "type": "emoji",
+        "value": "🏥"
+      },
+      "category": "health",
+      "provider": "SMART on FHIR",
+      "permissions": [
+        {
+          "streamId": "allergy",
+          "defaultName": "Allergies and intolerances",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-basophils",
+          "defaultName": "Basophils",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-eosinophils",
+          "defaultName": "Eosinophils",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-hematocrit",
+          "defaultName": "Hematocrit",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-hemoglobin",
+          "defaultName": "Hemoglobin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-lymphocytes",
+          "defaultName": "Lymphocytes",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-mch",
+          "defaultName": "MCH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-mchc",
+          "defaultName": "MCHC",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-mcv",
+          "defaultName": "MCV",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-metamyelocytes",
+          "defaultName": "Metamyelocytes",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-monocytes",
+          "defaultName": "Monocytes",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-mpv",
+          "defaultName": "MPV",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-myelocytes",
+          "defaultName": "Myelocytes",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-neutrophils",
+          "defaultName": "Neutrophils",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-neutrophils-band",
+          "defaultName": "Band neutrophils",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-neutrophils-segmented",
+          "defaultName": "Segmented neutrophils",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-nucleated-rbc",
+          "defaultName": "Nucleated red blood cells",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-platelets",
+          "defaultName": "Platelets",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-rbc",
+          "defaultName": "Red blood cells",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-rdw",
+          "defaultName": "RDW",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-reticulocytes",
+          "defaultName": "Reticulocytes",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-reticulocytes-hemoglobin",
+          "defaultName": "Reticulocyte hemoglobin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-reticulocytes-immature-fraction",
+          "defaultName": "Immature reticulocyte fraction",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-wbc",
+          "defaultName": "White blood cells",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-aptt",
+          "defaultName": "aPTT",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-fibrinogen",
+          "defaultName": "Fibrinogen",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-inr",
+          "defaultName": "INR",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-prothrombin-activity",
+          "defaultName": "Prothrombin activity (Quick)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-prothrombin-time",
+          "defaultName": "Prothrombin time",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coded",
+          "defaultName": "Other blood results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-esr",
+          "defaultName": "ESR",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-hba1c",
+          "defaultName": "HbA1c",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-pressure",
+          "defaultName": "Blood Pressure",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-rbc-magnesium",
+          "defaultName": "Magnesium (RBC)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-17-oh-progesterone",
+          "defaultName": "17-OH progesterone",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-acth",
+          "defaultName": "ACTH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-albumin",
+          "defaultName": "Albumin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-aldosterone",
+          "defaultName": "Aldosterone",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-alp",
+          "defaultName": "ALP",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-alt",
+          "defaultName": "ALT",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-amh",
+          "defaultName": "AMH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-amylase",
+          "defaultName": "Amylase",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-androstenedione",
+          "defaultName": "Androstenedione",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ast",
+          "defaultName": "AST",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-bile-acids",
+          "defaultName": "Bile acids",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-bilirubin-direct",
+          "defaultName": "Direct bilirubin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-bilirubin-total",
+          "defaultName": "Total bilirubin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-bun",
+          "defaultName": "Blood urea nitrogen",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-c-peptide",
+          "defaultName": "C-peptide",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ca-125",
+          "defaultName": "CA-125",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-calcium",
+          "defaultName": "Calcium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ceruloplasmin",
+          "defaultName": "Ceruloplasmin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-chloride",
+          "defaultName": "Chloride",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cholesterol-hdl",
+          "defaultName": "HDL cholesterol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cholesterol-ldl",
+          "defaultName": "LDL cholesterol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cholesterol-total",
+          "defaultName": "Total cholesterol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-co2",
+          "defaultName": "CO2",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-copper",
+          "defaultName": "Copper",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cortisol",
+          "defaultName": "Cortisol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-creatinine",
+          "defaultName": "Creatinine",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-crp",
+          "defaultName": "CRP",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-crp-hs",
+          "defaultName": "hs-CRP",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-dhea-s",
+          "defaultName": "DHEA-S",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-egfr",
+          "defaultName": "eGFR",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-estradiol",
+          "defaultName": "Estradiol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ferritin",
+          "defaultName": "Ferritin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-folate",
+          "defaultName": "Folate",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-free-t3",
+          "defaultName": "Free T3",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-free-t4",
+          "defaultName": "Free T4",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-fsh",
+          "defaultName": "FSH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ggt",
+          "defaultName": "GGT",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-globulin",
+          "defaultName": "Globulin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-glucose-fasting",
+          "defaultName": "Fasting glucose",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-glucose-random",
+          "defaultName": "Glucose (untimed)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-haptoglobin",
+          "defaultName": "Haptoglobin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-homocysteine",
+          "defaultName": "Homocysteine",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-iga",
+          "defaultName": "IgA",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-igg",
+          "defaultName": "IgG",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-igm",
+          "defaultName": "IgM",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-insulin",
+          "defaultName": "Insulin (untimed)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-insulin-fasting",
+          "defaultName": "Fasting insulin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-iron",
+          "defaultName": "Iron",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ldh",
+          "defaultName": "LDH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-lh",
+          "defaultName": "LH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-lipase",
+          "defaultName": "Lipase",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-magnesium",
+          "defaultName": "Magnesium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-phosphate",
+          "defaultName": "Phosphate",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-potassium",
+          "defaultName": "Potassium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-progesterone",
+          "defaultName": "Progesterone",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-prolactin",
+          "defaultName": "Prolactin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-protein-total",
+          "defaultName": "Total protein",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-psa-total",
+          "defaultName": "Total PSA",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-pth",
+          "defaultName": "PTH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-reverse-t3",
+          "defaultName": "Reverse T3",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-selenium",
+          "defaultName": "Selenium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-shbg",
+          "defaultName": "SHBG",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-sodium",
+          "defaultName": "Sodium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-testosterone-free",
+          "defaultName": "Free testosterone",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-testosterone-total",
+          "defaultName": "Total testosterone",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-thyroglobulin",
+          "defaultName": "Thyroglobulin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-thyroglobulin-antibodies",
+          "defaultName": "Thyroglobulin antibodies",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-tibc",
+          "defaultName": "Total iron-binding capacity",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-total-t3",
+          "defaultName": "Total T3",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-tpo-antibodies",
+          "defaultName": "TPO antibodies",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-trab",
+          "defaultName": "TRAb",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-transferrin-saturation",
+          "defaultName": "Transferrin saturation",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-triglycerides",
+          "defaultName": "Triglycerides",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-tsh",
+          "defaultName": "TSH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-tsi",
+          "defaultName": "TSI",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-a",
+          "defaultName": "Vitamin A",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-b12",
+          "defaultName": "Vitamin B12",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-b6",
+          "defaultName": "Vitamin B6",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-c",
+          "defaultName": "Vitamin C",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-d-125oh",
+          "defaultName": "Vitamin D (active)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-d-25oh",
+          "defaultName": "Vitamin D (25-OH)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-zinc",
+          "defaultName": "Zinc",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-csf-coded",
+          "defaultName": "Cerebrospinal fluid results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-heart-rate",
+          "defaultName": "Heart Rate",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-height",
+          "defaultName": "Body Height",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-oxygen-saturation",
+          "defaultName": "Oxygen Saturation",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-concentration",
+          "defaultName": "Sperm concentration",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-dna-fragmentation",
+          "defaultName": "Sperm DNA fragmentation",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-morphology-normal",
+          "defaultName": "Normal-form sperm morphology",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-motility-progressive",
+          "defaultName": "Sperm motility — progressive (PR)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-motility-total",
+          "defaultName": "Sperm motility — total (PR+NP)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-tmc",
+          "defaultName": "Total motile count",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-vitality",
+          "defaultName": "Sperm vitality",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-volume",
+          "defaultName": "Semen volume",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-temperature",
+          "defaultName": "Body Temperature",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-creatinine",
+          "defaultName": "Creatinine",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-coded",
+          "defaultName": "Other urine results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-hormones-e3g",
+          "defaultName": "E3G",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-hormones-fsh",
+          "defaultName": "FSH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-hormones-hcg",
+          "defaultName": "hCG",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-hormones-lh",
+          "defaultName": "LH",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-hormones-pdg",
+          "defaultName": "PdG",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-weight",
+          "defaultName": "Body Weight",
+          "level": "contribute"
+        },
+        {
+          "streamId": "condition",
+          "defaultName": "Condition",
+          "level": "contribute"
+        },
+        {
+          "streamId": "documents",
+          "defaultName": "Medical documents",
+          "level": "contribute"
+        },
+        {
+          "streamId": "fertility-test-opk",
+          "defaultName": "Ovulation Test (OPK)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "fertility-test-pregnancy",
+          "defaultName": "Pregnancy Test",
+          "level": "contribute"
+        },
+        {
+          "streamId": "immunization",
+          "defaultName": "Vaccinations",
+          "level": "contribute"
+        },
+        {
+          "streamId": "lifestyle-tobacco-smoking",
+          "defaultName": "Smoking",
+          "level": "contribute"
+        },
+        {
+          "streamId": "medication-intake",
+          "defaultName": "Intake",
+          "level": "contribute"
+        },
+        {
+          "streamId": "medication-prescription",
+          "defaultName": "Prescriptions",
+          "level": "contribute"
+        },
+        {
+          "streamId": "sync-status-ehr-patient-access",
+          "defaultName": "Patient portal connection status",
+          "level": "contribute"
+        }
+      ],
+      "hook": {
+        "initiate": {
+          "method": "POST",
+          "url": "https://demo-bridge-ehr.datasafe.dev/ehr/initiate",
+          "auth": "ApiEndpoint ${apiEndpoint}",
+          "body": {
+            "returnUrl": "${returnUrl}"
+          },
+          "openUrlField": "openUrl"
+        },
+        "open": {
+          "url": "${openUrl}",
+          "embed": false
+        },
+        "resync": {
+          "initiate": {
+            "method": "POST",
+            "url": "https://demo-bridge-ehr.datasafe.dev/ehr/resync",
+            "auth": "ApiEndpoint ${apiEndpoint}",
+            "body": {
+              "returnUrl": "${returnUrl}"
+            },
+            "openUrlField": "openUrl"
+          },
+          "url": "${openUrl}",
+          "embed": false
+        },
+        "disconnect": {
+          "method": "POST",
+          "url": "https://demo-bridge-ehr.datasafe.dev/ehr/revoke",
+          "auth": "ApiEndpoint ${apiEndpoint}"
+        }
+      },
+      "lastSync": {
+        "type": "api",
+        "url": "https://demo-bridge-ehr.datasafe.dev/ehr/lastSync",
+        "auth": "ApiEndpoint ${apiEndpoint}",
+        "field": "lastSyncedAt",
+        "needsReauthField": "needsReauth",
+        "faultyField": "faulty",
+        "connectedField": "connected"
       }
     }
   ],
