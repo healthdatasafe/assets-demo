@@ -4,6 +4,14 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-10.1
+
+- `apps/list.json`: new file importer `bridge-marquette-nfppro` ("Marquette NFP Pro"): imports the app's CSV chart
+  export, opened embedded at `https://demo-bridge-cycles-files.datasafe.dev/marquette` (bridge-cycles-files `1c2892e`).
+  Permissions at `manage`: the `app-marquette-nfppro` tree (raw days, raw cycles, day notes) and the eleven items the
+  adapter writes. Placeholder icon (a plain "M") until a real one is supplied. No `statusStreamId`: the data model has
+  no `sync-status-*` leaf for it yet.
+
 ## 2026-12-09.2
 
 - `apps/list.json`: `bridge-ehr-patient-access`'s `lastSync` declares `"countsField": "counts"`, so hds-webapp shows the
