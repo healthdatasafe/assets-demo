@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-09.2",
+  "version": "2026-12-10.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -487,6 +487,124 @@
       "lastSync": {
         "type": "pryv-stream",
         "streamId": "app-read-your-body"
+      }
+    },
+    {
+      "id": "bridge-marquette-nfppro",
+      "origins": [
+        "https://demo-bridge-cycles-files.datasafe.dev"
+      ],
+      "name": "Marquette NFP Pro",
+      "description": {
+        "en": "Import your Marquette NFP Pro chart into HDS",
+        "fr": "Importez votre tableau Marquette NFP Pro dans HDS"
+      },
+      "consentMessage": {
+        "en": "The Marquette NFP Pro importer reads the CSV chart export of the Marquette NFP Pro app in your browser and writes cycle, bleeding, cervical fluid, temperature, Mira hormone, ovulation test, intercourse and note events into your HDS account. Subsequent uploads update the events that have changed in the file (incremental sync). Nothing is uploaded anywhere else.",
+        "fr": "L'importateur Marquette NFP Pro lit dans votre navigateur l'export CSV du tableau de l'application Marquette NFP Pro et écrit les événements de cycle, saignement, glaire cervicale, température, hormones Mira, tests d'ovulation, rapports sexuels et notes dans votre compte HDS. Les imports suivants mettent à jour les événements modifiés dans le fichier (synchronisation incrémentale). Rien n'est envoyé ailleurs."
+      },
+      "icon": {
+        "type": "base64",
+        "value": "data:image/png;base64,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"
+      },
+      "category": "health",
+      "provider": "Marquette NFP Pro",
+      "actionButton": {
+        "label": {
+          "en": "Upload new data",
+          "fr": "Importer de nouvelles données"
+        }
+      },
+      "permissions": [
+        {
+          "streamId": "app-marquette-nfppro",
+          "defaultName": "Marquette NFP Pro (imported)",
+          "level": "manage"
+        },
+        {
+          "streamId": "app-marquette-nfppro-raw-days",
+          "defaultName": "Marquette raw days",
+          "level": "manage"
+        },
+        {
+          "streamId": "app-marquette-nfppro-raw-cycles",
+          "defaultName": "Marquette raw cycles",
+          "level": "manage"
+        },
+        {
+          "streamId": "app-marquette-nfppro-app-notes",
+          "defaultName": "Marquette day notes",
+          "level": "manage"
+        },
+        {
+          "streamId": "fertility-cycles-start",
+          "defaultName": "Cycle start",
+          "level": "manage"
+        },
+        {
+          "streamId": "fertility-tracking-method",
+          "defaultName": "Fertility-tracking methods",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-vulva-bleeding",
+          "defaultName": "Bleeding",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-vulva-bleeding-clots",
+          "defaultName": "Blood clots",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-vulva-mucus-inspect",
+          "defaultName": "Cervical fluid",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-temperature-basal",
+          "defaultName": "Basal body temperature",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-urine-hormones-lh",
+          "defaultName": "LH (urine)",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-urine-hormones-e3g",
+          "defaultName": "E3G (urine)",
+          "level": "manage"
+        },
+        {
+          "streamId": "body-urine-hormones-pdg",
+          "defaultName": "PdG (urine)",
+          "level": "manage"
+        },
+        {
+          "streamId": "fertility-test-opk",
+          "defaultName": "Ovulation test (OPK)",
+          "level": "manage"
+        },
+        {
+          "streamId": "fertility-sexual-activity",
+          "defaultName": "Sexual activity",
+          "level": "manage"
+        }
+      ],
+      "hook": {
+        "open": {
+          "url": "https://demo-bridge-cycles-files.datasafe.dev/marquette",
+          "embed": true,
+          "params": {
+            "apiEndpoint": "${apiEndpoint}",
+            "return": "${returnUrl}"
+          }
+        }
+      },
+      "lastSync": {
+        "type": "pryv-stream",
+        "streamId": "app-marquette-nfppro"
       }
     },
     {
