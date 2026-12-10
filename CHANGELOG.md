@@ -4,6 +4,12 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-10.2
+
+- `apps/list.json`: `bridge-marquette-nfppro` follows the importer's v0.2 (bridge-cycles-files `9dd566c`, data-model
+  4.85.0): `statusStreamId` `sync-status-marquette-nfppro` (the leaf 4.85.0 added), a `fertility-monitor-reading`
+  permission at `manage` (the Clearblue monitor reading), and the consent text names the Clearblue readings.
+
 ## 2026-12-10.1
 
 - `apps/list.json`: new file importer `bridge-marquette-nfppro` ("Marquette NFP Pro"): imports the app's CSV chart
