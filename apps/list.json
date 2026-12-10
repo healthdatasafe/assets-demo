@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.1",
+  "version": "2026-12-10.2",
   "apps": [
     {
       "id": "bridge-mira",
@@ -494,14 +494,15 @@
       "origins": [
         "https://demo-bridge-cycles-files.datasafe.dev"
       ],
+      "statusStreamId": "sync-status-marquette-nfppro",
       "name": "Marquette NFP Pro",
       "description": {
         "en": "Import your Marquette NFP Pro chart into HDS",
         "fr": "Importez votre tableau Marquette NFP Pro dans HDS"
       },
       "consentMessage": {
-        "en": "The Marquette NFP Pro importer reads the CSV chart export of the Marquette NFP Pro app in your browser and writes cycle, bleeding, cervical fluid, temperature, Mira hormone, ovulation test, intercourse and note events into your HDS account. Subsequent uploads update the events that have changed in the file (incremental sync). Nothing is uploaded anywhere else.",
-        "fr": "L'importateur Marquette NFP Pro lit dans votre navigateur l'export CSV du tableau de l'application Marquette NFP Pro et écrit les événements de cycle, saignement, glaire cervicale, température, hormones Mira, tests d'ovulation, rapports sexuels et notes dans votre compte HDS. Les imports suivants mettent à jour les événements modifiés dans le fichier (synchronisation incrémentale). Rien n'est envoyé ailleurs."
+        "en": "The Marquette NFP Pro importer reads the CSV chart export of the Marquette NFP Pro app in your browser and writes cycle, bleeding, cervical fluid, temperature, Mira hormone, Clearblue monitor reading, ovulation test, intercourse and note events into your HDS account. Subsequent uploads update the events that have changed in the file (incremental sync). Nothing is uploaded anywhere else.",
+        "fr": "L'importateur Marquette NFP Pro lit dans votre navigateur l'export CSV du tableau de l'application Marquette NFP Pro et écrit les événements de cycle, saignement, glaire cervicale, température, hormones Mira, lectures du moniteur Clearblue, tests d'ovulation, rapports sexuels et notes dans votre compte HDS. Les imports suivants mettent à jour les événements modifiés dans le fichier (synchronisation incrémentale). Rien n'est envoyé ailleurs."
       },
       "icon": {
         "type": "base64",
@@ -579,6 +580,11 @@
         {
           "streamId": "body-urine-hormones-pdg",
           "defaultName": "PdG (urine)",
+          "level": "manage"
+        },
+        {
+          "streamId": "fertility-monitor-reading",
+          "defaultName": "Fertility monitor reading",
           "level": "manage"
         },
         {
