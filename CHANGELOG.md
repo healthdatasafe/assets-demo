@@ -4,6 +4,13 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-18.1
+
+- `apps/list.json`: `bridge-ehr-patient-access` permissions follow the bridge's `config/permissions.json` at data-model
+  4.95.0 (bridge 0.11.1, healthdatasafe/bridge-ehr-patient-access#28): 50 more streams at `contribute` (146 → 196),
+  none removed (the 4.91.0 lab result theme streams, the residual coded streams, the lab items of 4.85.0 to 4.95.0).
+  The bridge 0.11.1 refuses a connect whose access lacks one of them, and a reconnect widens an older grant from here.
+
 ## 2026-12-10.2
 
 - `apps/list.json`: `bridge-marquette-nfppro` follows the importer's v0.2 (bridge-cycles-files `9dd566c`, data-model
