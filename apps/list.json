@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-10.2",
+  "version": "2026-12-18.1",
   "apps": [
     {
       "id": "bridge-mira",
@@ -666,6 +666,11 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-cbc-blasts",
+          "defaultName": "Blasts",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-cbc-eosinophils",
           "defaultName": "Eosinophils",
           "level": "contribute"
@@ -678,6 +683,11 @@
         {
           "streamId": "body-blood-cbc-hemoglobin",
           "defaultName": "Hemoglobin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-immature-granulocytes",
+          "defaultName": "Immature granulocytes",
           "level": "contribute"
         },
         {
@@ -741,8 +751,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-cbc-plasma-cells",
+          "defaultName": "Plasma cells",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-cbc-platelets",
           "defaultName": "Platelets",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-cbc-promyelocytes",
+          "defaultName": "Promyelocytes",
           "level": "contribute"
         },
         {
@@ -781,6 +801,21 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-coagulation-factor-ix",
+          "defaultName": "Factor IX",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-factor-viii",
+          "defaultName": "Factor VIII",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-coagulation-factor-xi",
+          "defaultName": "Factor XI",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-coagulation-fibrinogen",
           "defaultName": "Fibrinogen",
           "level": "contribute"
@@ -801,8 +836,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-coagulation-thrombin-time",
+          "defaultName": "Thrombin time",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-coded",
           "defaultName": "Other blood results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-drugs-coded",
+          "defaultName": "Drug levels and toxicology",
           "level": "contribute"
         },
         {
@@ -811,13 +856,33 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-glucose-capillary",
+          "defaultName": "Capillary glucose",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-hba1c",
           "defaultName": "HbA1c",
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-immunity-coded",
+          "defaultName": "Immunity and vaccine response",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-infection-coded",
+          "defaultName": "Infectious disease tests",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-pressure",
-          "defaultName": "Blood Pressure",
+          "defaultName": "Blood pressure",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-rbc-folate",
+          "defaultName": "Folate (RBC)",
           "level": "contribute"
         },
         {
@@ -836,8 +901,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-afp",
+          "defaultName": "AFP",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-albumin",
           "defaultName": "Albumin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-aldolase",
+          "defaultName": "Aldolase",
           "level": "contribute"
         },
         {
@@ -861,8 +936,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-ammonia",
+          "defaultName": "Ammonia",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-amylase",
           "defaultName": "Amylase",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-amylase-pancreatic",
+          "defaultName": "Pancreatic amylase",
           "level": "contribute"
         },
         {
@@ -951,6 +1036,11 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-creatine-kinase",
+          "defaultName": "Creatine kinase",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-creatinine",
           "defaultName": "Creatinine",
           "level": "contribute"
@@ -963,6 +1053,16 @@
         {
           "streamId": "body-blood-serum-crp-hs",
           "defaultName": "hs-CRP",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-ctx",
+          "defaultName": "CTX",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cystatin-c",
+          "defaultName": "Cystatin C",
           "level": "contribute"
         },
         {
@@ -1026,8 +1126,23 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-growth-hormone",
+          "defaultName": "Growth hormone",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-haptoglobin",
           "defaultName": "Haptoglobin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-hcg",
+          "defaultName": "hCG",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-holotranscobalamin",
+          "defaultName": "Holotranscobalamin",
           "level": "contribute"
         },
         {
@@ -1038,6 +1153,11 @@
         {
           "streamId": "body-blood-serum-iga",
           "defaultName": "IgA",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-igf-1",
+          "defaultName": "IGF-1",
           "level": "contribute"
         },
         {
@@ -1086,6 +1206,16 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-nt-probnp",
+          "defaultName": "NT-proBNP",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-p1np",
+          "defaultName": "P1NP",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-phosphate",
           "defaultName": "Phosphate",
           "level": "contribute"
@@ -1093,6 +1223,11 @@
         {
           "streamId": "body-blood-serum-potassium",
           "defaultName": "Potassium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-procalcitonin",
+          "defaultName": "Procalcitonin",
           "level": "contribute"
         },
         {
@@ -1181,6 +1316,11 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-transferrin",
+          "defaultName": "Transferrin",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-transferrin-saturation",
           "defaultName": "Transferrin saturation",
           "level": "contribute"
@@ -1191,6 +1331,16 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-serum-troponin-i",
+          "defaultName": "Troponin I",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-troponin-i-hs",
+          "defaultName": "hs-Troponin I",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-serum-tsh",
           "defaultName": "TSH",
           "level": "contribute"
@@ -1198,6 +1348,11 @@
         {
           "streamId": "body-blood-serum-tsi",
           "defaultName": "TSI",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-uric-acid",
+          "defaultName": "Uric acid",
           "level": "contribute"
         },
         {
@@ -1241,18 +1396,43 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-csf-infection-coded",
+          "defaultName": "Infectious disease tests on cerebrospinal fluid",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-heart-rate",
-          "defaultName": "Heart Rate",
+          "defaultName": "Heart rate",
           "level": "contribute"
         },
         {
           "streamId": "body-height",
-          "defaultName": "Body Height",
+          "defaultName": "Body height",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-other-coded",
+          "defaultName": "Results on other samples",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-other-drugs-coded",
+          "defaultName": "Drug levels and toxicology on other samples",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-other-infection-coded",
+          "defaultName": "Infectious disease tests on other samples",
           "level": "contribute"
         },
         {
           "streamId": "body-oxygen-saturation",
-          "defaultName": "Oxygen Saturation",
+          "defaultName": "Oxygen saturation",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-coded",
+          "defaultName": "Other semen results",
           "level": "contribute"
         },
         {
@@ -1261,8 +1441,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-semen-count-total",
+          "defaultName": "Total sperm count",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-semen-dna-fragmentation",
           "defaultName": "Sperm DNA fragmentation",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-semen-infection-coded",
+          "defaultName": "Infectious disease tests on semen",
           "level": "contribute"
         },
         {
@@ -1296,8 +1486,33 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-stool-coded",
+          "defaultName": "Stool test results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-stool-infection-coded",
+          "defaultName": "Infectious disease tests on stool",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-temperature",
-          "defaultName": "Body Temperature",
+          "defaultName": "Body temperature",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-albumin",
+          "defaultName": "Albumin",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-calcium",
+          "defaultName": "Calcium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-chloride",
+          "defaultName": "Chloride",
           "level": "contribute"
         },
         {
@@ -1306,8 +1521,38 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-urine-chemistry-phosphate",
+          "defaultName": "Phosphate",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-potassium",
+          "defaultName": "Potassium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-protein",
+          "defaultName": "Protein",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-sodium",
+          "defaultName": "Sodium",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-chemistry-urea",
+          "defaultName": "Urea",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-urine-coded",
           "defaultName": "Other urine results",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-urine-drugs-coded",
+          "defaultName": "Drug levels and toxicology in urine",
           "level": "contribute"
         },
         {
@@ -1336,13 +1581,18 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-urine-infection-coded",
+          "defaultName": "Infectious disease tests on urine",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-weight",
-          "defaultName": "Body Weight",
+          "defaultName": "Body weight",
           "level": "contribute"
         },
         {
           "streamId": "condition",
-          "defaultName": "Condition",
+          "defaultName": "Conditions",
           "level": "contribute"
         },
         {
@@ -1352,12 +1602,12 @@
         },
         {
           "streamId": "fertility-test-opk",
-          "defaultName": "Ovulation Test (OPK)",
+          "defaultName": "Ovulation test (OPK)",
           "level": "contribute"
         },
         {
           "streamId": "fertility-test-pregnancy",
-          "defaultName": "Pregnancy Test",
+          "defaultName": "Pregnancy test",
           "level": "contribute"
         },
         {
