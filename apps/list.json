@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-18.1",
+  "version": "2026-12-21.3",
   "apps": [
     {
       "id": "bridge-mira",
@@ -1678,6 +1678,45 @@
         "faultyField": "faulty",
         "connectedField": "connected",
         "countsField": "counts"
+      }
+    },
+    {
+      "id": "fhir-share",
+      "name": "Share FHIR data",
+      "description": {
+        "en": "Share a health summary with a link or QR code, for the time you choose",
+        "fr": "Partagez un résumé de santé par un lien ou un code QR, pour la durée que vous choisissez",
+        "de": "Teilen Sie eine Gesundheitszusammenfassung per Link oder QR-Code, für die von Ihnen gewählte Dauer",
+        "es": "Comparta un resumen de salud con un enlace o un código QR, durante el tiempo que usted elija",
+        "it": "Condivida un riepilogo sanitario con un link o un codice QR, per il tempo che sceglie",
+        "pt-BR": "Compartilhe um resumo de saúde por link ou código QR, pelo tempo que você escolher"
+      },
+      "consentMessage": {
+        "en": "Share FHIR data may add and remove health links in your account, nothing else. To build a summary, it asks you to sign in and choose what it may read.",
+        "fr": "Share FHIR data peut ajouter et retirer des liens santé dans votre compte, rien d'autre. Pour préparer un résumé, il vous demande de vous connecter et de choisir ce qu'il peut lire.",
+        "de": "Share FHIR data darf Gesundheitslinks in Ihrem Konto hinzufügen und entfernen, sonst nichts. Für eine Zusammenfassung bittet es Sie, sich anzumelden und zu wählen, was es lesen darf.",
+        "es": "Share FHIR data puede añadir y quitar enlaces de salud en su cuenta, nada más. Para preparar un resumen, le pide que inicie sesión y elija lo que puede leer.",
+        "it": "Share FHIR data può aggiungere e rimuovere link sanitari nel Suo account, nient'altro. Per preparare un riepilogo, Le chiede di accedere e di scegliere cosa può leggere.",
+        "pt-BR": "Share FHIR data pode adicionar e remover links de saúde na sua conta, nada mais. Para preparar um resumo, ele pede que você entre e escolha o que ele pode ler."
+      },
+      "icon": {
+        "type": "emoji",
+        "value": "🔗"
+      },
+      "category": "sharing",
+      "provider": "Health Data Safe",
+      "permissions": [
+        {
+          "streamId": "health-links",
+          "defaultName": "Shared health links",
+          "level": "contribute"
+        }
+      ],
+      "hook": {
+        "open": {
+          "url": "https://demo-fhir-share.datasafe.dev/make/#endpoint=${apiEndpoint}&return=${returnUrl}",
+          "embed": false
+        }
       }
     }
   ],
