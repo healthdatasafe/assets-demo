@@ -4,6 +4,13 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-21.3
+
+- `apps/list.json`: new entry `fhir-share` ("Share FHIR data", plan 133 Part D v2), category `sharing` (hds-webapp lists
+  it in its own "Sharing" section of "+"). Permission `contribute` on `health-links` only; the hook opens
+  `https://demo-fhir-share.datasafe.dev/make/#endpoint=${apiEndpoint}&return=${returnUrl}` (fragment, no `initiate`:
+  static app). Descriptions and consent text in en, fr, de, es, it, pt-BR.
+
 ## 2026-12-21.2
 
 - `smart/ehr-apps.json`: the Inferno client's `launchUrl` is the SMART kit v1.0.3 suite route
