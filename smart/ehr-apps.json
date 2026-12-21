@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-21.1",
+  "version": "2026-12-21.2",
   "apps": [
     {
       "clientId": "inferno-ehr-patient",
       "persona": "patient",
       "name": "Inferno SMART EHR launch (test)",
-      "launchUrl": "http://localhost:8080/custom/smart/launch",
+      "launchUrl": "http://localhost:8080/custom/smart_stu2_2/launch",
       "region": "demo"
     }
   ]

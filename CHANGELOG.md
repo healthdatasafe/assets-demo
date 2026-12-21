@@ -4,6 +4,12 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-21.2
+
+- `smart/ehr-apps.json`: the Inferno client's `launchUrl` is the SMART kit v1.0.3 suite route
+  `/custom/smart_stu2_2/launch` (was `/custom/smart/launch`, which the kit does not wait on). Inferno SMART EHR launch
+  28/28 on demo with it.
+
 ## 2026-12-21.1
 
 - New `smart/ehr-apps.json`: the SMART apps a patient can open from HDS with an EHR launch (plan 133 Part E slice E1).
