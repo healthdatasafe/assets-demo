@@ -4,6 +4,13 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-21.1
+
+- New `smart/ehr-apps.json`: the SMART apps a patient can open from HDS with an EHR launch (plan 133 Part E slice E1).
+  The FHIR facade's `POST /_hds/launch` signs a launch only for a `clientId` listed here with `persona: patient`.
+  One entry, the Inferno SMART EHR launch test client `inferno-ehr-patient` (demo only, launch URL on the test rig).
+  Fields: `clientId`, `persona`, `name`, `launchUrl`, `region`; `version` is the cache-buster.
+
 ## 2026-12-18.1
 
 - `apps/list.json`: `bridge-ehr-patient-access` permissions follow the bridge's `config/permissions.json` at data-model
