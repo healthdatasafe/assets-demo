@@ -1,11 +1,18 @@
 {
-  "version": "2026-12-21.2",
+  "version": "2026-12-24.1",
   "apps": [
     {
       "clientId": "inferno-ehr-patient",
       "persona": "patient",
       "name": "Inferno SMART EHR launch (test)",
       "launchUrl": "http://localhost:8080/custom/smart_stu2_2/launch",
+      "region": "demo"
+    },
+    {
+      "clientId": "inferno-g10-ehr",
+      "persona": "ehr-practitioner",
+      "name": "Inferno g10 EHR Practitioner App (test)",
+      "launchUrl": "http://localhost:8083/custom/g10_certification/launch",
       "region": "demo"
     }
   ]
