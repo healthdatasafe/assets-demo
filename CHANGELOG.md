@@ -4,6 +4,18 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-27.1
+
+- `smart/ehr-apps.json`: new entry `inferno-prac-patient` (persona `ehr-practitioner`, demo only), the FHIR probe's
+  practitioner app registered with `patient/` scopes only: its launched sessions are restricted to the launched patient
+  (plan 133 E4a, probe family `prac`). The launch URL is a loopback placeholder: the probe never follows it.
+
+## 2026-12-24.1
+
+- `smart/ehr-apps.json`: new entry `inferno-g10-ehr` (persona `ehr-practitioner`, demo only), the ONC g10 EHR
+  Practitioner App test client (plan 133 E4a). `POST /_hds/launch` signs a practitioner launch only for a client listed
+  with that persona.
+
 ## 2026-12-21.3
 
 - `apps/list.json`: new entry `fhir-share` ("Share FHIR data", plan 133 Part D v2), category `sharing` (hds-webapp lists
