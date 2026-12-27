@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-21.3",
+  "version": "2026-12-27.2",
   "apps": [
     {
       "id": "bridge-mira",
@@ -866,6 +866,11 @@
           "level": "contribute"
         },
         {
+          "streamId": "body-blood-histamine",
+          "defaultName": "Histamine (whole blood)",
+          "level": "contribute"
+        },
+        {
           "streamId": "body-blood-immunity-coded",
           "defaultName": "Immunity and vaccine response",
           "level": "contribute"
@@ -878,6 +883,16 @@
         {
           "streamId": "body-blood-pressure",
           "defaultName": "Blood pressure",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-rbc-fatty-acids-omega-3-total",
+          "defaultName": "Total omega-3 fatty acids (RBC)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-rbc-fatty-acids-omega-6-total",
+          "defaultName": "Total omega-6 fatty acids (RBC)",
           "level": "contribute"
         },
         {
@@ -1013,6 +1028,11 @@
         {
           "streamId": "body-blood-serum-cholesterol-ldl",
           "defaultName": "LDL cholesterol",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-cholesterol-ldl-small-dense",
+          "defaultName": "Small dense LDL cholesterol",
           "level": "contribute"
         },
         {
@@ -1383,6 +1403,11 @@
         {
           "streamId": "body-blood-serum-vitamin-d-25oh",
           "defaultName": "Vitamin D (25-OH)",
+          "level": "contribute"
+        },
+        {
+          "streamId": "body-blood-serum-vitamin-e",
+          "defaultName": "Vitamin E",
           "level": "contribute"
         },
         {

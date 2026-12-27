@@ -4,6 +4,14 @@ Assets served at `https://healthdatasafe.github.io/assets-demo/` (GitHub Pages f
 referenced by `demo.datasafe.dev` service-info → `assets.definitions`. The `version` field in
 `apps/list.json` is the cache-buster consumers key on.
 
+## 2026-12-27.2
+
+- `apps/list.json`: `bridge-ehr-patient-access` permissions follow the bridge's `config/permissions.json` at data-model
+  4.101.1 (healthdatasafe/bridge-ehr-patient-access#38): 5 more streams at `contribute` (196 → 201), none removed
+  (`body-blood-histamine`, `body-blood-rbc-fatty-acids-omega-3-total`, `body-blood-rbc-fatty-acids-omega-6-total`,
+  `body-blood-serum-cholesterol-ldl-small-dense`, `body-blood-serum-vitamin-e`). The next bridge release refuses a
+  connect whose access lacks one of them; the running one accepts the wider access.
+
 ## 2026-12-27.1
 
 - `smart/ehr-apps.json`: new entry `inferno-prac-patient` (persona `ehr-practitioner`, demo only), the FHIR probe's
