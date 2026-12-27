@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24.1",
+  "version": "2026-12-27.1",
   "apps": [
     {
       "clientId": "inferno-ehr-patient",
@@ -13,6 +13,13 @@
       "persona": "ehr-practitioner",
       "name": "Inferno g10 EHR Practitioner App (test)",
       "launchUrl": "http://localhost:8083/custom/g10_certification/launch",
+      "region": "demo"
+    },
+    {
+      "clientId": "inferno-prac-patient",
+      "persona": "ehr-practitioner",
+      "name": "HDS FHIR probe, practitioner app with patient/ scopes (test)",
+      "launchUrl": "http://localhost/launch",
       "region": "demo"
     }
   ]
